@@ -1,0 +1,39 @@
+{
+ "name": "mechanical-keyboard",
+ "displayName": "Mechanical Keyboard",
+ "description": "This extension returns sounds on keystrokes",
+ "version": "0.1.1",
+ "engines": {
+    "vscode": "^1.78.0"
+ },
+ "activationEvents": [],
+ "main": "./out/extension.js",
+ "contributes": {
+    "commands": [
+        {
+            "command": "mechanical-keyboard.mechanicalkeyboard",
+            "title": "Mechanical Keyboard"
+        }
+    ]
+ },
+ "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc - watch -p ./",
+    "pretest": "npm run compile",
+    "test": "mocha out/test/**/*.test.js"
+ },
+   "devDependencies": {
+    "@types/glob": "^8.1.0",
+    "@types/mocha": "^10.0.6",
+    "@types/node": "^20.19.43",
+    "@types/vscode": "^1.85.0",
+    "assert": "^2.1.0",
+    "glob": "^8.1.0",
+    "mocha": "^10.2.0",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "node-web-audio-api": "^1.0.8"}
+
+}
